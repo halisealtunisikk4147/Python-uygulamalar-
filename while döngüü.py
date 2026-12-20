@@ -5,3 +5,4 @@ if tutar >= 50:
         kargo = 7
 
         print("Ödenecek:", tutar + kargo)
+        
